@@ -1,0 +1,20 @@
+{
+  "name": "kol-hunter-agent",
+  "version": "0.1.0",
+  "description": "Dev-first KOL / influencer hunter agent (Twitter v1)",
+  "main": "dist/cli.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "ts-node src/cli.ts"
+  },
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^25.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [],
+  "author": ""
+}
